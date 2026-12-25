@@ -1,0 +1,448 @@
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Console
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Contracts
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\DTOs
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Exceptions
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Http
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Models
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Policies
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Providers
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Traits
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Console\Commands
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Console\Commands\EnrichMultiMarketProductsCommand.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Contracts\AI
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Contracts\Analysis
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Contracts\Comparison
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Contracts\Currency
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Contracts\ExternalSources
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Contracts\Marketplaces
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Contracts\Matching
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Contracts\AI\AIProviderInterface.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Contracts\AI\MarketAnalysisEngineInterface.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Contracts\Analysis\OpportunityScoreStrategyInterface.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Contracts\Comparison\PriceComparisonServiceInterface.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Contracts\Currency\CurrencyConverterInterface.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Contracts\ExternalSources\Ebay
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Contracts\ExternalSources\ExternalSourceConnectorInterface.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Contracts\ExternalSources\ProductNormalizerInterface.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Contracts\ExternalSources\Ebay\EbayAuthServiceInterface.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Contracts\Marketplaces\MarketConnectorInterface.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Contracts\Matching\ProductMatchingServiceInterface.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\DTOs\AI
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\DTOs\Comparison
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\DTOs\ExternalSources
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\DTOs\Matching
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\DTOs\AI\AIProviderResultDto.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\DTOs\AI\MarketIntelligenceDto.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\DTOs\Comparison\ListingOfferComparisonDto.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\DTOs\Comparison\PriceComparisonResultDto.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\DTOs\ExternalSources\ExternalProductDto.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\DTOs\Matching\ProductMatchResult.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Exceptions\AI
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Exceptions\Ebay
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Exceptions\AI\AIAuthenticationException.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Exceptions\AI\AIException.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Exceptions\AI\AIProviderException.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Exceptions\AI\AIRateLimitException.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Exceptions\AI\AISchemaValidationException.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Exceptions\Ebay\EbayAuthenticationException.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Exceptions\Ebay\EbayClientException.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Exceptions\Ebay\EbayConnectionException.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Exceptions\Ebay\EbayIntegrationException.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Exceptions\Ebay\EbayRateLimitException.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Exceptions\Ebay\EbayServerException.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Widgets
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\AIAnalyses
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\CanonicalProducts
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\Categories
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\ProductListings
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\ProductMetrics
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\Products
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\ProductSources
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\Users
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\AIAnalyses\AIAnalysisResource.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\AIAnalyses\Pages
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\AIAnalyses\Schemas
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\AIAnalyses\Tables
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\AIAnalyses\Pages\CreateAIAnalysis.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\AIAnalyses\Pages\EditAIAnalysis.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\AIAnalyses\Pages\ListAIAnalyses.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\AIAnalyses\Pages\ViewAIAnalysis.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\AIAnalyses\Schemas\AIAnalysisForm.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\AIAnalyses\Schemas\AIAnalysisInfolist.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\AIAnalyses\Tables\AIAnalysesTable.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\CanonicalProducts\CanonicalProductResource.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\CanonicalProducts\Pages
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\CanonicalProducts\Schemas
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\CanonicalProducts\Tables
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\CanonicalProducts\Pages\CreateCanonicalProduct.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\CanonicalProducts\Pages\EditCanonicalProduct.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\CanonicalProducts\Pages\ListCanonicalProducts.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\CanonicalProducts\Pages\ViewCanonicalProduct.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\CanonicalProducts\Schemas\CanonicalProductForm.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\CanonicalProducts\Schemas\CanonicalProductInfolist.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\CanonicalProducts\Tables\CanonicalProductsTable.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\Categories\CategoryResource.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\Categories\Pages
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\Categories\Schemas
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\Categories\Tables
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\Categories\Pages\CreateCategory.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\Categories\Pages\EditCategory.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\Categories\Pages\ListCategories.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\Categories\Pages\ViewCategory.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\Categories\Schemas\CategoryForm.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\Categories\Schemas\CategoryInfolist.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\Categories\Tables\CategoriesTable.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\ProductListings\Pages
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\ProductListings\ProductListingResource.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\ProductListings\Schemas
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\ProductListings\Tables
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\ProductListings\Pages\CreateProductListing.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\ProductListings\Pages\EditProductListing.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\ProductListings\Pages\ListProductListings.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\ProductListings\Pages\ViewProductListing.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\ProductListings\Schemas\ProductListingForm.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\ProductListings\Schemas\ProductListingInfolist.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\ProductListings\Tables\ProductListingsTable.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\ProductMetrics\Pages
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\ProductMetrics\ProductMetricResource.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\ProductMetrics\Schemas
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\ProductMetrics\Tables
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\ProductMetrics\Pages\CreateProductMetric.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\ProductMetrics\Pages\EditProductMetric.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\ProductMetrics\Pages\ListProductMetrics.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\ProductMetrics\Pages\ViewProductMetric.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\ProductMetrics\Schemas\ProductMetricForm.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\ProductMetrics\Schemas\ProductMetricInfolist.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\ProductMetrics\Tables\ProductMetricsTable.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\Products\Pages
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\Products\ProductResource.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\Products\Schemas
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\Products\Tables
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\Products\Pages\CreateProduct.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\Products\Pages\EditProduct.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\Products\Pages\ListProducts.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\Products\Pages\ViewProduct.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\Products\Schemas\ProductForm.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\Products\Schemas\ProductInfolist.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\Products\Tables\ProductsTable.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\ProductSources\Pages
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\ProductSources\ProductSourceResource.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\ProductSources\Schemas
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\ProductSources\Tables
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\ProductSources\Pages\CreateProductSource.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\ProductSources\Pages\EditProductSource.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\ProductSources\Pages\ListProductSources.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\ProductSources\Pages\ViewProductSource.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\ProductSources\Schemas\ProductSourceForm.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\ProductSources\Schemas\ProductSourceInfolist.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\ProductSources\Tables\ProductSourcesTable.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\Users\Pages
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\Users\Schemas
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\Users\Tables
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\Users\UserResource.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\Users\Pages\CreateUser.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\Users\Pages\EditUser.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\Users\Pages\ListUsers.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\Users\Pages\ViewUser.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\Users\Schemas\UserForm.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\Users\Schemas\UserInfolist.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Resources\Users\Tables\UsersTable.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Widgets\CommerceStatsOverview.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Filament\Widgets\OpportunityScoreChart.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Http\Controllers
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Http\Requests
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Http\Resources
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Http\Controllers\Api
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Http\Controllers\Controller.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Http\Controllers\Api\V1
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Http\Controllers\Api\V1\AI
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Http\Controllers\Api\V1\AnalysisController.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Http\Controllers\Api\V1\AuthController.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Http\Controllers\Api\V1\CategoryController.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Http\Controllers\Api\V1\MarketResearch
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Http\Controllers\Api\V1\ProductController.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Http\Controllers\Api\V1\ProductListingController.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Http\Controllers\Api\V1\ProductSourceController.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Http\Controllers\Api\V1\AI\AIProductAnalysisController.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Http\Controllers\Api\V1\MarketResearch\EbayMarketResearchController.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Http\Requests\Api
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Http\Requests\Api\V1
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Http\Requests\Api\V1\AI
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Http\Requests\Api\V1\Analysis
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Http\Requests\Api\V1\Auth
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Http\Requests\Api\V1\MarketResearch
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Http\Requests\Api\V1\Product
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Http\Requests\Api\V1\AI\AnalyzeProductRequest.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Http\Requests\Api\V1\Analysis\StandaloneAnalysisRequest.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Http\Requests\Api\V1\Auth\LoginRequest.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Http\Requests\Api\V1\Auth\RegisterRequest.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Http\Requests\Api\V1\MarketResearch\EbayItemDetailsRequest.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Http\Requests\Api\V1\MarketResearch\EbaySearchRequest.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Http\Requests\Api\V1\Product\AnalyzeProductRequest.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Http\Requests\Api\V1\Product\CanonicalProductFilterRequest.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Http\Requests\Api\V1\Product\PriceComparisonRequest.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Http\Requests\Api\V1\Product\ProductFilterRequest.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Http\Resources\Api
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Http\Resources\Api\V1
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Http\Resources\Api\V1\AI
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Http\Resources\Api\V1\CanonicalProductDetailResource.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Http\Resources\Api\V1\CanonicalProductResource.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Http\Resources\Api\V1\CategoryResource.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Http\Resources\Api\V1\Concerns
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Http\Resources\Api\V1\MarketResearch
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Http\Resources\Api\V1\PriceComparisonResource.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Http\Resources\Api\V1\ProductDetailResource.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Http\Resources\Api\V1\ProductListingResource.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Http\Resources\Api\V1\ProductMetricResource.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Http\Resources\Api\V1\ProductResource.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Http\Resources\Api\V1\ProductSourceResource.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Http\Resources\Api\V1\UserResource.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Http\Resources\Api\V1\AI\AIAnalysisResource.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Http\Resources\Api\V1\Concerns\BuildsCanonicalProductPayload.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Http\Resources\Api\V1\MarketResearch\MarketSearchResultResource.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Models\AIAnalysis.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Models\CanonicalProduct.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Models\Category.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Models\Product.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Models\ProductListing.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Models\ProductMetric.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Models\ProductSource.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Models\User.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Policies\AIAnalysisPolicy.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Policies\ProductMetricPolicy.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Providers\AppServiceProvider.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Providers\Filament
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Providers\Filament\AdminPanelProvider.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\AI
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\Analysis
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\Auth
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\Comparison
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\Currency
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\ExternalSources
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\MarketResearch
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\Matching
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\Product
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\AI\AIProviderManager.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\AI\Context
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\AI\DataTruthLevel.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\AI\Prompts
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\AI\Providers
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\AI\Recommendation
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\AI\Validation
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\AI\Context\AIContextBuilder.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\AI\Prompts\Contracts
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\AI\Prompts\ProductAnalysisPromptV1.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\AI\Prompts\Contracts\PromptInterface.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\AI\Providers\MockAIProvider.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\AI\Providers\OpenAIProvider.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\AI\Recommendation\AIRecommendationEngine.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\AI\Validation\AIResponseValidator.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\Analysis\LandedCostService.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\Analysis\OpportunityScoreEngine.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\Analysis\ProductAnalysisEngine.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\Analysis\Strategies
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\Analysis\Strategies\HeuristicScoreStrategy.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\Auth\AuthService.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\Comparison\PriceComparisonService.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\Currency\LiveCurrencyConverter.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\Currency\StaticCurrencyConverter.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\ExternalSources\Connectors
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\ExternalSources\Ebay
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\ExternalSources\ExternalSourceManager.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\ExternalSources\Normalizers
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\ExternalSources\ProductNormalizationService.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\ExternalSources\Connectors\AbstractSourceConnector.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\ExternalSources\Connectors\DummyJsonCatalogConnector.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\ExternalSources\Connectors\EbayConnector.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\ExternalSources\Connectors\MockEbayConnector.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\ExternalSources\Connectors\MockExternalSourceConnector.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\ExternalSources\Connectors\SerpApiGoogleShoppingConnector.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\ExternalSources\Ebay\EbayAuthService.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\ExternalSources\Normalizers\AlibabaProductNormalizer.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\ExternalSources\Normalizers\AliExpressProductNormalizer.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\ExternalSources\Normalizers\AmazonProductNormalizer.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\ExternalSources\Normalizers\EbayProductNormalizer.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\ExternalSources\Normalizers\GenericProductNormalizer.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\MarketResearch\MarketResearchService.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\Matching\ProductMatchingService.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\Product\CanonicalProductQueryService.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\Product\MultiMarketEnricherService.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\Product\ProductImageService.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\Product\ProductIngestionService.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\Product\ProductQueryService.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Services\Product\ProductUrlResolverService.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\app\Traits\ApiResponseTrait.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\routes\api.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\routes\console.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\routes\web.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\tests\Feature
+D:\ai-commerce-assistant-main\ai-commerce-assistant\tests\TestCase.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\tests\Unit
+D:\ai-commerce-assistant-main\ai-commerce-assistant\tests\Feature\Api
+D:\ai-commerce-assistant-main\ai-commerce-assistant\tests\Feature\ExampleTest.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\tests\Feature\FilamentAdminPanelTest.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\tests\Feature\MultiMarketPipelineTest.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\tests\Feature\ProductIngestionTest.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\tests\Feature\Api\V1
+D:\ai-commerce-assistant-main\ai-commerce-assistant\tests\Feature\Api\V1\AIProductAnalysisApiTest.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\tests\Feature\Api\V1\AuthApiTest.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\tests\Feature\Api\V1\CanonicalProductApiTest.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\tests\Feature\Api\V1\EbayMarketResearchApiTest.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\tests\Feature\Api\V1\ProductResearchApiTest.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\tests\Unit\AI
+D:\ai-commerce-assistant-main\ai-commerce-assistant\tests\Unit\CurrencySafetyTest.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\tests\Unit\Ebay
+D:\ai-commerce-assistant-main\ai-commerce-assistant\tests\Unit\ExampleTest.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\tests\Unit\ExternalSourcesArchitectureTest.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\tests\Unit\FinancialAnalysisEngineTest.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\tests\Unit\FreeLiveApisTest.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\tests\Unit\LandedCostServiceTest.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\tests\Unit\PriceComparisonTest.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\tests\Unit\ProductAnalysisEnginePersistenceTest.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\tests\Unit\ProductMatchingTest.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\tests\Unit\ProductNormalizationTest.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\tests\Unit\AI\AIAnalysisConfidenceMigrationTest.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\tests\Unit\AI\AIContextBuilderTest.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\tests\Unit\AI\AIProviderManagerTest.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\tests\Unit\AI\AIRecommendationEngineTest.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\tests\Unit\AI\AIResponseValidatorTest.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\tests\Unit\AI\OpenAIProviderTest.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\tests\Unit\Ebay\EbayAuthServiceTest.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\tests\Unit\Ebay\EbayConnectorTest.php
+D:\ai-commerce-assistant-main\ai-commerce-assistant\tests\Unit\Ebay\EbayNormalizerTest.php
+---COMPOSER--- 
+{
+    "$schema": "https://getcomposer.org/schema.json",
+    "name": "laravel/laravel",
+    "type": "project",
+    "description": "The skeleton application for the Laravel framework.",
+    "keywords": ["laravel", "framework"],
+    "license": "MIT",
+    "require": {
+        "php": "^8.3",
+        "filament/filament": "^5.11",
+        "kirschbaum-development/eloquent-power-joins": "4.4.1",
+        "laravel/framework": "^13.17",
+        "laravel/sanctum": "^4.0",
+        "laravel/tinker": "^3.0",
+        "nette/php-generator": "4.2.5"
+    },
+    "require-dev": {
+        "fakerphp/faker": "^1.23",
+        "laravel/pail": "^1.2.5",
+        "laravel/pao": "^1.0.6",
+        "laravel/pint": "1.32.2",
+        "mockery/mockery": "^1.6",
+        "nunomaduro/collision": "^8.6",
+        "pestphp/pest": "4.7.8",
+        "pestphp/pest-plugin-laravel": "4.1.0",
+        "phpunit/phpunit": "^12.5.12"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/",
+            "Database\\Factories\\": "database/factories/",
+            "Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "setup": [
+            "composer install",
+            "@php -r \"file_exists('.env') || copy('.env.example', '.env');\"",
+            "@php artisan key:generate",
+            "@php artisan migrate --force",
+            "npm install --ignore-scripts",
+            "npm run build"
+        ],
+        "dev": [
+            "Composer\\Config::disableProcessTimeout",
+            "@php artisan dev"
+        ],
+        "test": [
+            "@php artisan config:clear --ansi @no_additional_args",
+            "@php artisan test"
+        ],
+        "post-autoload-dump": [
+            "Illuminate\\Foundation\\ComposerScripts::postAutoloadDump",
+            "@php artisan package:discover --ansi",
+            "@php artisan filament:upgrade"
+        ],
+        "post-update-cmd": [
+            "@php artisan vendor:publish --tag=laravel-assets --ansi --force"
+        ],
+        "post-root-package-install": [
+            "@php -r \"file_exists('.env') || copy('.env.example', '.env');\""
+        ],
+        "post-create-project-cmd": [
+            "@php artisan key:generate --ansi",
+            "@php -r \"file_exists('database/database.sqlite') || touch('database/database.sqlite');\"",
+            "@php artisan migrate --graceful --ansi"
+        ],
+        "pre-package-uninstall": [
+            "Illuminate\\Foundation\\ComposerScripts::prePackageUninstall"
+        ]
+    },
+    "extra": {
+        "laravel": {
+            "dont-discover": []
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "preferred-install": "dist",
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true,
+            "php-http/discovery": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
+---PHPUNIT--- 
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="vendor/phpunit/phpunit/phpunit.xsd"
+         bootstrap="vendor/autoload.php"
+         colors="true"
+>
+    <testsuites>
+        <testsuite name="Unit">
+            <directory>tests/Unit</directory>
+        </testsuite>
+        <testsuite name="Feature">
+            <directory>tests/Feature</directory>
+        </testsuite>
+    </testsuites>
+    <source>
+        <include>
+            <directory>app</directory>
+        </include>
+    </source>
+    <php>
+        <env name="APP_ENV" value="testing"/>
+        <env name="APP_LOCALE" value="ar"/>
+        <env name="APP_FALLBACK_LOCALE" value="ar"/>
+        <env name="APP_MAINTENANCE_DRIVER" value="file"/>
+        <env name="BCRYPT_ROUNDS" value="4"/>
+        <env name="BROADCAST_CONNECTION" value="null"/>
+        <env name="CACHE_STORE" value="array"/>
+        <env name="DB_CONNECTION" value="sqlite"/>
+        <env name="DB_DATABASE" value=":memory:"/>
+        <env name="DB_URL" value=""/>
+        <env name="MAIL_MAILER" value="array"/>
+        <env name="QUEUE_CONNECTION" value="sync"/>
+        <env name="SESSION_DRIVER" value="array"/>
+        <env name="PULSE_ENABLED" value="false"/>
+        <env name="TELESCOPE_ENABLED" value="false"/>
+        <env name="NIGHTWATCH_ENABLED" value="false"/>
+    </php>
+</phpunit>
